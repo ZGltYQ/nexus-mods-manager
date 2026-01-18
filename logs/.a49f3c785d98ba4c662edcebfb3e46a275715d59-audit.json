@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/zgltyq/nexus-mods-manager/logs/.a49f3c785d98ba4c662edcebfb3e46a275715d59-audit.json",
+    "files": [
+        {
+            "date": 1767820934949,
+            "name": "/home/zgltyq/nexus-mods-manager/logs/mcp-puppeteer-2026-01-07.log",
+            "hash": "4a073f4e669bf2010cae7b981cad34f252cb18eeb05cc1040a2d513414269237"
+        },
+        {
+            "date": 1767855433777,
+            "name": "/home/zgltyq/nexus-mods-manager/logs/mcp-puppeteer-2026-01-08.log",
+            "hash": "2ac91d3c29661a1a548f23cf3ffd1a38ebc1df1c991640c0a6eed0c0a028574d"
+        },
+        {
+            "date": 1768722859640,
+            "name": "/home/zgltyq/nexus-mods-manager/logs/mcp-puppeteer-2026-01-18.log",
+            "hash": "89e00209c1e8ebef1fe8f4cf4e2e2a5a38fb78c0175304ab708e166653fd8719"
+        }
+    ],
+    "hashType": "sha256"
+}

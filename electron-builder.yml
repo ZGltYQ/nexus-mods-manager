@@ -1,0 +1,49 @@
+appId: com.nexus-mods-manager.app
+productName: Nexus Mods Manager
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintignore,.eslintrc.cjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+asarUnpack:
+  - resources/**
+  - node_modules/better-sqlite3/**
+  - node_modules/7zip-min/**
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Game
+  maintainer: Nexus Mods Manager Contributors
+  vendor: Nexus Mods Manager
+  synopsis: Linux-native Nexus Mods manager
+  description: A modern mod manager for Nexus Mods, built for Linux with Steam/Proton game support.
+  mimeTypes:
+    - x-scheme-handler/nxm
+  desktop:
+    Name: Nexus Mods Manager
+    Comment: Manage mods from Nexus Mods
+    Categories: Game;Utility;
+    MimeType: x-scheme-handler/nxm;
+    StartupNotify: true
+appImage:
+  artifactName: ${name}-${version}-${arch}.AppImage
+deb:
+  artifactName: ${name}-${version}-${arch}.deb
+  depends:
+    - libgtk-3-0
+    - libnotify4
+    - libnss3
+    - libxss1
+    - libxtst6
+    - xdg-utils
+    - libatspi2.0-0
+    - libuuid1
+  afterInstall: scripts/postinst.sh
+publish:
+  provider: generic
+  url: https://example.com/releases
